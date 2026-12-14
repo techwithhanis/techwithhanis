@@ -5,9 +5,18 @@ Building automation tools, APIs and bots. I like small, self-hosted things that 
 ### 🔧 Tech
 `Python` · `Flask` · `Node.js` · `n8n` · `Docker` · `REST APIs` · `Automation`
 
-### 📦 Featured project
+### 🎁 Free: 150 n8n workflow templates
 
-**[temp-gmail-api](https://github.com/techwithhanis/temp-gmail-api)** — Unlimited disposable email aliases that land in your own Gmail inbox. Self-hosted Flask REST API + dark-mode dashboard, Docker ready.
+[![150 Free n8n Workflow Templates](https://raw.githubusercontent.com/techwithhanis/free-n8n-workflow-templates/main/cover.png)](https://www.contentrewardz.com/store/150-free-n8n-workflow-templates-ai-rag-devops-business-autom-dc47f2)
+
+150 ready-to-import n8n workflows across 23 categories — AI agents, RAG, DevOps, CRM, SEO, e-commerce — free, with Docker Compose and a secret validator.
+**[Download all 150 free →](https://www.contentrewardz.com/store/150-free-n8n-workflow-templates-ai-rag-devops-business-autom-dc47f2)** · [5 samples + full catalog on GitHub](https://github.com/techwithhanis/free-n8n-workflow-templates)
+
+### 📦 Featured projects
+
+- **[temp-gmail-api](https://github.com/techwithhanis/temp-gmail-api)** — disposable gmail.com addresses with automatic OTP reading, webhooks and an MCP server for AI agents
+- **[uptime-pulse-monitor](https://github.com/techwithhanis/uptime-pulse-monitor)** — self-hosted uptime monitoring with Discord & Telegram alerts and a public status page
+- **[linkhub-bio-studio](https://github.com/techwithhanis/linkhub-bio-studio)** — self-hosted Linktree alternative with click analytics and a QR code studio
 
 ### 📊 Stats
 
