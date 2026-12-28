@@ -1,5 +1,18 @@
 # Hi, I'm Hanish 👋 — **TechWithHanish**
 
+## Your idea to app
+
+We're Tech With Hanish, a software team with 10+ years of experience in web, desktop, Android and iOS. Tell us your idea and we'll design it, build it and launch it.
+
+**Start a project: [techwithhanish.com](https://techwithhanish.com)**
+
+### 📱 Apps we've built
+
+- **TWH Studio** — turns long videos into vertical clips on your Android phone
+- **[Clip Engine](https://clip.techwithhanish.com)** — turns one video into a week of clips
+
+---
+
 Building automation tools, APIs and bots. I like small, self-hosted things that solve one annoying problem well.
 
 ### 🔧 Tech
