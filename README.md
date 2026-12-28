@@ -1,40 +1,38 @@
-# Hi, I'm Hanish 👋 — **TechWithHanish**
+[![Your idea to app. Tech With Hanish builds web, desktop, Android and iOS apps.](banner.png)](https://techwithhanish.com)
 
-## Your idea to app
+# Hi, I'm Hanish 👋
 
-We're Tech With Hanish, a software team with 10+ years of experience in web, desktop, Android and iOS. Tell us your idea and we'll design it, build it and launch it.
+I run **Tech With Hanish**, a software team with 10+ years of experience. Tell us your idea and we'll design it, build it and launch it.
 
-**Start a project: [techwithhanish.com](https://techwithhanish.com)**
+**[Start a project at techwithhanish.com →](https://techwithhanish.com)**
 
-### 📱 Apps we've built
+## What we build
 
-- **TWH Studio** — turns long videos into vertical clips on your Android phone
-- **[Clip Engine](https://clip.techwithhanish.com)** — turns one video into a week of clips
+- **Mobile apps** for Android and iOS
+- **Web apps and SaaS**, from first version to full platform
+- **Desktop software**
+- **AI and automation:** agents, n8n workflows, APIs and bots
 
----
+## Our own products
 
-Building automation tools, APIs and bots. I like small, self-hosted things that solve one annoying problem well.
+| Product | What it does |
+|---|---|
+| **[TWH Studio](https://techwithhanish.com/downloads/clipphone/)** | Turns long videos into vertical clips on your Android phone |
+| **[Clip Engine](https://clip.techwithhanish.com)** | Turns one video into a week of clips |
 
-### 🔧 Tech
-`Python` · `Flask` · `Node.js` · `n8n` · `Docker` · `REST APIs` · `Automation`
+## Free and open source
 
-### 🎁 Free: 150 n8n workflow templates
+| Project | What it does |
+|---|---|
+| **[free-n8n-workflow-templates](https://github.com/techwithhanis/free-n8n-workflow-templates)** | Ready-to-import n8n workflows for AI agents, RAG, DevOps, CRM and SEO |
+| **[temp-gmail-api](https://github.com/techwithhanis/temp-gmail-api)** | Gmail aliases with automatic OTP reading, webhooks and an MCP server |
+| **[uptime-pulse-monitor](https://github.com/techwithhanis/uptime-pulse-monitor)** | Self-hosted uptime monitoring with Discord and Telegram alerts |
+| **[linkhub-bio-studio](https://github.com/techwithhanis/linkhub-bio-studio)** | Self-hosted Linktree alternative with click analytics and QR codes |
 
-[![150 Free n8n Workflow Templates](https://raw.githubusercontent.com/techwithhanis/free-n8n-workflow-templates/main/cover.png)](https://www.contentrewardz.com/store/150-free-n8n-workflow-templates-ai-rag-devops-business-autom-dc47f2)
+[![150 free n8n workflow templates](https://raw.githubusercontent.com/techwithhanis/free-n8n-workflow-templates/main/cover.png)](https://www.contentrewardz.com/store/150-free-n8n-workflow-templates-ai-rag-devops-business-autom-dc47f2)
 
-150 ready-to-import n8n workflows across 23 categories — AI agents, RAG, DevOps, CRM, SEO, e-commerce — free, with Docker Compose and a secret validator.
-**[Download all 150 free →](https://www.contentrewardz.com/store/150-free-n8n-workflow-templates-ai-rag-devops-business-autom-dc47f2)** · [5 samples + full catalog on GitHub](https://github.com/techwithhanis/free-n8n-workflow-templates)
+**[Download all 150 n8n workflows free →](https://www.contentrewardz.com/store/150-free-n8n-workflow-templates-ai-rag-devops-business-autom-dc47f2)**
 
-### 📦 Featured projects
+## Tools we use
 
-- **[temp-gmail-api](https://github.com/techwithhanis/temp-gmail-api)** — disposable gmail.com addresses with automatic OTP reading, webhooks and an MCP server for AI agents
-- **[uptime-pulse-monitor](https://github.com/techwithhanis/uptime-pulse-monitor)** — self-hosted uptime monitoring with Discord & Telegram alerts and a public status page
-- **[linkhub-bio-studio](https://github.com/techwithhanis/linkhub-bio-studio)** — self-hosted Linktree alternative with click analytics and a QR code studio
-
-### 📊 Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=techwithhanis&show_icons=true&hide_border=true&theme=tokyonight)
-
----
-
-⭐ If any of my projects help you out, a star means a lot.
+`Python` · `Flask` · `Node.js` · `React Native` · `Next.js` · `PostgreSQL` · `Docker` · `n8n` · `REST APIs`
