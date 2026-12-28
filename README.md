@@ -1,8 +1,8 @@
 [![Your idea to app. Tech With Hanish builds web, desktop, Android and iOS apps.](banner.png)](https://techwithhanish.com)
 
-# Hi, I'm Hanish 👋
+# Tech With Hanish
 
-I run **Tech With Hanish**, a software team with 10+ years of experience. Tell us your idea and we'll design it, build it and launch it.
+Hi, I'm **Shilpa Rani**, founder of Tech With Hanish 👋 We're a software team with 10+ years of experience. Tell us your idea and we'll design it, build it and launch it.
 
 **[Start a project at techwithhanish.com →](https://techwithhanish.com)**
 
