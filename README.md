@@ -24,6 +24,7 @@ Hi, I'm **Shilpa Rani**, founder of Tech With Hanish 👋 We're a software team 
 
 | Project | What it does |
 |---|---|
+| **[bad-day](https://github.com/techwithhanis/bad-day)** | See your website the way a user sees it on their worst day: cracked screen, blazing sun, slow internet |
 | **[free-n8n-workflow-templates](https://github.com/techwithhanis/free-n8n-workflow-templates)** | Ready-to-import n8n workflows for AI agents, RAG, DevOps, CRM and SEO |
 | **[temp-gmail-api](https://github.com/techwithhanis/temp-gmail-api)** | Gmail aliases with automatic OTP reading, webhooks and an MCP server |
 | **[uptime-pulse-monitor](https://github.com/techwithhanis/uptime-pulse-monitor)** | Self-hosted uptime monitoring with Discord and Telegram alerts |
