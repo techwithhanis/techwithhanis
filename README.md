@@ -24,6 +24,7 @@ Hi, I'm **Shilpa Rani**, founder of Tech With Hanish 👋 We're a software team 
 
 | Project | What it does |
 |---|---|
+| **[enough-news](https://github.com/techwithhanis/enough-news)** | A daily news digest that ends: ten stories picked for you, no API key. [See today's page](https://techwithhanis.github.io/enough-news/) |
 | **[bad-day](https://github.com/techwithhanis/bad-day)** | See your website the way a user sees it on their worst day: cracked screen, blazing sun, slow internet |
 | **[quick-question](https://github.com/techwithhanis/quick-question)** | Asks new contributors one question about their own pull request, before a maintainer has to read it |
 | **[free-n8n-workflow-templates](https://github.com/techwithhanis/free-n8n-workflow-templates)** | Ready-to-import n8n workflows for AI agents, RAG, DevOps, CRM and SEO |
