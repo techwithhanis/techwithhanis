@@ -13,6 +13,10 @@ Hi, I'm **Shilpa Rani**, founder of Tech With Hanish 👋 We're a software team 
 - **Desktop software**
 - **AI and automation:** agents, n8n workflows, APIs and bots
 
+## Free guides
+
+Having an app built? [Seven short guides](guides/README.md): test your idea without code, compare quotes, and what to get before the final payment.
+
 ## Our own products
 
 | Product | What it does |
